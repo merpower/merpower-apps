@@ -4,22 +4,17 @@
       "name": "World News Reader: Audio & RSS",
       "versions": [
         {
-          "version": "v2.4.0",
-          "date": "2026-11-20",
+          "version": "v2.2.0",
+          "date": "2026-11-27",
           "changes": [
-            "Added 360° Multi-Source AI Summary feature for comprehensive news digests",
-            "Improved audio playback stability and background queue handling",
-            "Performance optimizations and bug fixes"
+            "• Faster & more reliable Cloud AI summaries and 360° multi-source synthesis with zero setup",
+            "• Full Greek language support across all screens, menus, and notifications",
+            "• Smoother reading experience and faster feed loading",
+            "• Enhanced article sharing and stability improvements",
+           
           ]
         },
-        {
-          "version": "v2.3.0",
-          "date": "2026-10-15",
-          "changes": [
-            "Enhanced RSS feed parser for faster article loading",
-            "UI refinements in dark mode"
-          ]
-        }
+        
       ]
     },
     "finmate": {
