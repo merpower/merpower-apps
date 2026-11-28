@@ -5,14 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Merpower Apps — Android Applications</title>
   <meta name="description" content="Official page and release changelogs for Merpower Apps on Google Play." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="hero">
     <div class="container">
-      <div class="badge">Indie Android Studio</div>
+      <div class="m3-chip">
+        <span class="dot"></span>
+        Indie Android Studio
+      </div>
       <h1>Merpower Apps</h1>
-      <p class="subtitle">Clean, practical mobile apps built for productivity, news reading, and personal finance.</p>
+      <p class="subtitle">Clean, practical mobile apps built with Material You for productivity, news reading, and personal finance.</p>
     </div>
   </header>
 
@@ -20,103 +26,123 @@
     <section class="apps-grid">
       <!-- App 1: World News Reader -->
       <article class="app-card">
-        <div class="app-header">
-        <img src="assets/worldnewsreader.png" alt="World News Reader Logo" class="app-icon-img" />          <div>
-            <h2>World News Reader: Audio &amp; RSS</h2>
-            <span class="tag">News &amp; Magazines</span>
+        <div>
+          <div class="app-header">
+            <img src="assets/worldnewsreader.png" alt="World News Reader Logo" class="app-icon-img" />
+            <div>
+              <h2>World News Reader: Audio &amp; RSS</h2>
+              <span class="tag">News &amp; Magazines</span>
+            </div>
           </div>
+          <p class="app-desc">
+            Follow global RSS feeds, listen to articles with built-in audio playback, and get 360° multi-source AI summaries in one distraction-free reader.
+          </p>
         </div>
-        <p class="app-desc">
-          Follow global RSS feeds, listen to articles with built-in audio playback, and get 360° multi-source AI summaries in one distraction-free reader.
-        </p>
-        <div class="latest-release" id="latest-worldnewsreader">Loading latest version...</div>
-        <div class="card-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.merpower.worldnewsreader" target="_blank" rel="noopener" class="btn btn-primary">
-            Google Play
-          </a>
-          <button class="btn btn-secondary" onclick="openChangelog('worldnewsreader')">
-            Changelog
-          </button>
-          <a href="#privacy-worldnewsreader" class="btn btn-link">Privacy Policy</a>
+        <div>
+          <div class="latest-release" id="latest-worldnewsreader">Loading latest version...</div>
+          <div class="card-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.merpower.worldnewsreader" target="_blank" rel="noopener" class="btn btn-filled">
+              Google Play
+            </a>
+            <button class="btn btn-tonal" onclick="openChangelog('worldnewsreader')">
+              Changelog
+            </button>
+            <a href="#privacy-worldnewsreader" class="btn btn-text">Privacy Policy</a>
+          </div>
         </div>
       </article>
 
       <!-- App 2: FinMate -->
       <article class="app-card">
-        <div class="app-header">
-          <div class="app-icon fin-icon">FM</div>
-          <div>
-            <h2>FinMate: Expenses &amp; Budget</h2>
-            <span class="tag">Finance</span>
+        <div>
+          <div class="app-header">
+            <img src="assets/finmate.png" alt="FinMate Logo" class="app-icon-img" />
+            <div>
+              <h2>FinMate: Expenses &amp; Budget</h2>
+              <span class="tag">Finance</span>
+            </div>
           </div>
+          <p class="app-desc">
+            Track daily expenses, set monthly budgets, and gain clear insights into your spending habits with a fast, intuitive interface.
+          </p>
         </div>
-        <p class="app-desc">
-          Track daily expenses, set monthly budgets, and gain clear insights into your spending habits with a fast, intuitive interface.
-        </p>
-        <div class="latest-release" id="latest-finmate">Loading latest version...</div>
-        <div class="card-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" class="btn btn-primary">
-            Google Play
-          </a>
-          <button class="btn btn-secondary" onclick="openChangelog('finmate')">
-            Changelog
-          </button>
-          <a href="#privacy-finmate" class="btn btn-link">Privacy Policy</a>
+        <div>
+          <div class="latest-release" id="latest-finmate">Loading latest version...</div>
+          <div class="card-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" class="btn btn-filled">
+              Google Play
+            </a>
+            <button class="btn btn-tonal" onclick="openChangelog('finmate')">
+              Changelog
+            </button>
+            <a href="#privacy-finmate" class="btn btn-text">Privacy Policy</a>
+          </div>
         </div>
       </article>
 
       <!-- App 3: My Notes -->
       <article class="app-card">
-        <div class="app-header">
-          <div class="app-icon notes-icon">MN</div>
-          <div>
-            <h2>My Notes &#9866; Notepad &amp; Checklist</h2>
-            <span class="tag">Productivity</span>
+        <div>
+          <div class="app-header">
+            <img src="assets/mynotes.png" alt="My Notes Logo" class="app-icon-img" />
+            <div>
+              <h2>My Notes &#9866; Notepad &amp; Checklist</h2>
+              <span class="tag">Productivity</span>
+            </div>
           </div>
+          <p class="app-desc">
+            Capture quick notes, organize daily to-do checklists, and keep your thoughts structured with a clean, lightweight notepad.
+          </p>
         </div>
-        <p class="app-desc">
-          Capture quick notes, organize daily to-do checklists, and keep your thoughts structured with a clean, lightweight notepad.
-        </p>
-        <div class="latest-release" id="latest-mynotes">Loading latest version...</div>
-        <div class="card-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.merpower.mynotes" target="_blank" rel="noopener" class="btn btn-primary">
-            Google Play
-          </a>
-          <button class="btn btn-secondary" onclick="openChangelog('mynotes')">
-            Changelog
-          </button>
-          <a href="#privacy-mynotes" class="btn btn-link">Privacy Policy</a>
+        <div>
+          <div class="latest-release" id="latest-mynotes">Loading latest version...</div>
+          <div class="card-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.merpower.mynotes" target="_blank" rel="noopener" class="btn btn-filled">
+              Google Play
+            </a>
+            <button class="btn btn-tonal" onclick="openChangelog('mynotes')">
+              Changelog
+            </button>
+            <a href="#privacy-mynotes" class="btn btn-text">Privacy Policy</a>
+          </div>
         </div>
       </article>
 
       <!-- App 4: Ειδήσεις Τώρα -->
       <article class="app-card">
-        <div class="app-header">
-          <div class="app-icon grnews-icon">ΕΝ</div>
-          <div>
-            <h2>Ειδήσεις Τώρα &#9866; Ελληνικά Νέα</h2>
-            <span class="tag">News &amp; Magazines</span>
+        <div>
+          <div class="app-header">
+            <img src="assets/greeknews.png" alt="Ειδήσεις Τώρα Logo" class="app-icon-img" />
+            <div>
+              <h2>Ειδήσεις Τώρα &#9866; Ελληνικά Νέα</h2>
+              <span class="tag">News &amp; Magazines</span>
+            </div>
           </div>
+          <p class="app-desc">
+            Όλες οι τελευταίες ειδήσεις από κορυφαία ελληνικά μέσα ενημέρωσης, συγκεντρωμένες σε μία γρήγορη και εύχρηστη εφαρμογή.
+          </p>
         </div>
-        <p class="app-desc">
-          Όλες οι τελευταίες ειδήσεις από κορυφαία ελληνικά μέσα ενημέρωσης, συγκεντρωμένες σε μία γρήγορη και εύχρηστη εφαρμογή.
-        </p>
-        <div class="latest-release" id="latest-greeknews">Loading latest version...</div>
-        <div class="card-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.merpower.greeknews" target="_blank" rel="noopener" class="btn btn-primary">
-            Google Play
-          </a>
-          <button class="btn btn-secondary" onclick="openChangelog('greeknews')">
-            Changelog
-          </button>
-          <a href="#privacy-greeknews" class="btn btn-link">Privacy Policy</a>
+        <div>
+          <div class="latest-release" id="latest-greeknews">Loading latest version...</div>
+          <div class="card-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.merpower.greeknews" target="_blank" rel="noopener" class="btn btn-filled">
+              Google Play
+            </a>
+            <button class="btn btn-tonal" onclick="openChangelog('greeknews')">
+              Changelog
+            </button>
+            <a href="#privacy-greeknews" class="btn btn-text">Privacy Policy</a>
+          </div>
         </div>
       </article>
     </section>
 
     <!-- Full Inline Changelogs Section -->
     <section class="changelog-section">
-      <h2>Release History</h2>
+      <div class="section-header">
+        <h2>Release History</h2>
+        <p>Select an application to view its latest updates and improvements.</p>
+      </div>
       <div class="tabs">
         <button class="tab active" data-app="worldnewsreader" onclick="switchTab('worldnewsreader', this)">World News Reader</button>
         <button class="tab" data-app="finmate" onclick="switchTab('finmate', this)">FinMate</button>
@@ -127,12 +153,12 @@
     </section>
   </main>
 
-  <!-- Modal for quick changelog view -->
+  <!-- Material 3 Dialog for quick changelog view -->
   <div id="changelog-modal" class="modal hidden" onclick="closeModalOnBackdrop(event)">
     <div class="modal-content">
       <div class="modal-header">
         <h3 id="modal-title">Changelog</h3>
-        <button class="close-btn" onclick="closeModal()">&times;</button>
+        <button class="icon-btn" onclick="closeModal()" aria-label="Close">&times;</button>
       </div>
       <div id="modal-body" class="timeline"></div>
     </div>
@@ -161,7 +187,7 @@
           const el = document.getElementById(`latest-${key}`);
           if (el && app.versions.length > 0) {
             const latest = app.versions[0];
-            el.innerHTML = `Latest: <strong>${latest.version}</strong> <span>(${latest.date})</span>`;
+            el.innerHTML = `<span class="rel-badge">Latest</span> <strong>${latest.version}</strong> <span class="rel-date">&bull; ${latest.date}</span>`;
           }
         }
 
@@ -197,7 +223,7 @@
 
     function openChangelog(appKey) {
       if (!changelogData || !changelogData.apps[appKey]) return;
-      document.getElementById('modal-title').textContent = `${changelogData.apps[appKey].name} — Changelog`;
+      document.getElementById('modal-title').textContent = `${changelogData.apps[appKey].name}`;
       renderTimeline(appKey, 'modal-body');
       document.getElementById('changelog-modal').classList.remove('hidden');
     }
