@@ -27,12 +27,7 @@
             "General stability improvements"
           ]
         },
-         {
-          "version": "v1.4.0",
-          "date": "2026-09-28",
-          "changes": [
-            "Improved recurring transactions management",
-            "Minor UI polish and bug fixes"
+         
           ]
         }
       ]
