@@ -30,20 +30,20 @@
         }
       ]
     },
-    "finmate": {
-      "name": "FinMate: Expenses & Budget",
+    "greeknews": {
+      "name": "Ειδήσεις Τώρα - Ελληνικά Νέα",
       "versions": [
         {
-          "version": "v1.0.1",
-          "date": "2026-11-26",
+          "version": "v2.5.0",
+          "date": "2026-11-28",
           "changes": [
-            "✨ What's New in v1.0.1:",
-            "• Instant Quick Setup: Set your Payday and initial Bank & Cash balances right during onboarding for immediate Safe-to-Spend tracking.",
-            "• Ad-Free Honeymoon: Enjoy a clean start with no ads or premature consent popups for your first 3 days or up to 10 transactions.",
-            "• UI Polish: Smoother navigation animations and responsive layout fixes for compact screens."
+            "• Ταχύτερη και πιο αξιόπιστη AI σύνοψη & 360° ανάλυση ειδήσεων με καθαρή μορφοποίηση κειμένου.",
+            "• Έξυπνο onboarding: επιλέξτε απευθείας τις αγαπημένες σας ελληνικές πηγές από την πρώτη εκκίνηση.",
+            "• Αναβαθμισμένος συγχρονισμός αγαπημένων στο cloud.",
+            "• Πιο ξεκούραστη διάταξη ροής, βελτιωμένη κοινοποίηση άρθρων και γενικές βελτιώσεις ταχύτητας & σταθερότητας."
           ]
         }
       ]
-    },
+    }
   }
 }
