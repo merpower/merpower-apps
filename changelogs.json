@@ -29,6 +29,21 @@
           ]
         }
       ]
-    }
+    },
+    "finmate": {
+      "name": "FinMate: Expenses & Budget",
+      "versions": [
+        {
+          "version": "v1.0.1",
+          "date": "2026-11-26",
+          "changes": [
+            "✨ What's New in v1.0.1:",
+            "• Instant Quick Setup: Set your Payday and initial Bank & Cash balances right during onboarding for immediate Safe-to-Spend tracking.",
+            "• Ad-Free Honeymoon: Enjoy a clean start with no ads or premature consent popups for your first 3 days or up to 10 transactions.",
+            "• UI Polish: Smoother navigation animations and responsive layout fixes for compact screens."
+          ]
+        }
+      ]
+    },
   }
 }
