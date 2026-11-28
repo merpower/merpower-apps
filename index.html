@@ -65,54 +65,52 @@
           <a href="#privacy-finmate" class="btn btn-link">Privacy Policy</a>
         </div>
       </article>
-    </section>
 
-     <!-- App 3: My Notes -->
+      <!-- App 3: My Notes -->
       <article class="app-card">
         <div class="app-header">
-          <div class="app-icon fin-icon">FM</div>
+          <div class="app-icon notes-icon">MN</div>
           <div>
             <h2>My Notes &#9866; Notepad &amp; Checklist</h2>
-            <span class="tag">Finance</span>
+            <span class="tag">Productivity</span>
           </div>
         </div>
         <p class="app-desc">
-          Track daily expenses, set monthly budgets, and gain clear insights into your spending habits with a fast, intuitive interface.
+          Capture quick notes, organize daily to-do checklists, and keep your thoughts structured with a clean, lightweight notepad.
         </p>
-        <div class="latest-release" id="latest-finmate">Loading latest version...</div>
+        <div class="latest-release" id="latest-mynotes">Loading latest version...</div>
         <div class="card-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" class="btn btn-primary">
+          <a href="https://play.google.com/store/apps/details?id=com.merpower.mynotes" target="_blank" rel="noopener" class="btn btn-primary">
             Google Play
           </a>
-          <button class="btn btn-secondary" onclick="openChangelog('finmate')">
+          <button class="btn btn-secondary" onclick="openChangelog('mynotes')">
             Changelog
           </button>
-          <a href="#privacy-finmate" class="btn btn-link">Privacy Policy</a>
+          <a href="#privacy-mynotes" class="btn btn-link">Privacy Policy</a>
         </div>
       </article>
-    </section>
 
-     <!-- App 4: Ελληνικά Νέα -->
+      <!-- App 4: Ειδήσεις Τώρα -->
       <article class="app-card">
         <div class="app-header">
-          <div class="app-icon fin-icon">FM</div>
+          <div class="app-icon grnews-icon">ΕΝ</div>
           <div>
-            <h2>Ειδήσεις Τώρα &#9866; Eλληνικά Νέα</h2>
-            <span class="tag">Finance</span>
+            <h2>Ειδήσεις Τώρα &#9866; Ελληνικά Νέα</h2>
+            <span class="tag">News &amp; Magazines</span>
           </div>
         </div>
         <p class="app-desc">
-          Track daily expenses, set monthly budgets, and gain clear insights into your spending habits with a fast, intuitive interface.
+          Όλες οι τελευταίες ειδήσεις από κορυφαία ελληνικά μέσα ενημέρωσης, συγκεντρωμένες σε μία γρήγορη και εύχρηστη εφαρμογή.
         </p>
-        <div class="latest-release" id="latest-finmate">Loading latest version...</div>
+        <div class="latest-release" id="latest-greeknews">Loading latest version...</div>
         <div class="card-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" class="btn btn-primary">
+          <a href="https://play.google.com/store/apps/details?id=com.merpower.greeknews" target="_blank" rel="noopener" class="btn btn-primary">
             Google Play
           </a>
-          <button class="btn btn-secondary" onclick="openChangelog('finmate')">
+          <button class="btn btn-secondary" onclick="openChangelog('greeknews')">
             Changelog
           </button>
-          <a href="#privacy-finmate" class="btn btn-link">Privacy Policy</a>
+          <a href="#privacy-greeknews" class="btn btn-link">Privacy Policy</a>
         </div>
       </article>
     </section>
@@ -123,6 +121,8 @@
       <div class="tabs">
         <button class="tab active" data-app="worldnewsreader" onclick="switchTab('worldnewsreader', this)">World News Reader</button>
         <button class="tab" data-app="finmate" onclick="switchTab('finmate', this)">FinMate</button>
+        <button class="tab" data-app="mynotes" onclick="switchTab('mynotes', this)">My Notes</button>
+        <button class="tab" data-app="greeknews" onclick="switchTab('greeknews', this)">Ειδήσεις Τώρα</button>
       </div>
       <div id="changelog-timeline" class="timeline"></div>
     </section>
@@ -158,7 +158,6 @@
         const res = await fetch('changelogs.json?v=' + Date.now());
         changelogData = await res.json();
 
-        // Populate latest version badges on cards
         for (const [key, app] of Object.entries(changelogData.apps)) {
           const el = document.getElementById(`latest-${key}`);
           if (el && app.versions.length > 0) {
@@ -167,7 +166,6 @@
           }
         }
 
-        // Render default timeline tab
         renderTimeline('worldnewsreader', 'changelog-timeline');
       } catch (err) {
         console.error('Failed to load changelogs:', err);
@@ -199,7 +197,7 @@
     }
 
     function openChangelog(appKey) {
-      if (!changelogData) return;
+      if (!changelogData || !changelogData.apps[appKey]) return;
       document.getElementById('modal-title').textContent = `${changelogData.apps[appKey].name} — Changelog`;
       renderTimeline(appKey, 'modal-body');
       document.getElementById('changelog-modal').classList.remove('hidden');
