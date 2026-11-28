@@ -1,1 +1,3 @@
-
+User-agent: *
+Allow: /
+Sitemap: https://merpower.github.io/sitemap.xml
