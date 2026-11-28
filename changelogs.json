@@ -44,6 +44,23 @@
           ]
         }
       ]
-    }
+    },
+     "mynotes": {
+      "name": "My Notes - Notepad & Checklist",
+      "versions": [
+        {
+          "version": "v3.2.0",
+          "date": "2026-11-21",
+          "changes": [
+            "✨ What's New: Fluid Motion & Rich Attachments!",
+
+            "🔍 Fullscreen Photo Viewer: Zoom, pan, and share photos in full resolution with pinch-to-zoom.",
+            "📄 Document & PDF Attachments: Easily attach PDFs and documents with safe permanent local storage.",
+            "⚡ Butter-Smooth Animations: Ultra-fluid 60/120fps screen transitions with zero stutter.",
+            "🚀 Speed & Memory Boost: Up to 95% less GPU memory usage on image cards and a lighter app."
+          ]
+        }
+      ]
+    },
   }
 }
