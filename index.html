@@ -1,1 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merpower Apps — Android Applications</title>
+  <meta name="description" content="Official page and release changelogs for Merpower Apps on Google Play." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">Indie Android Studio</div>
+      <h1>Merpower Apps</h1>
+      <p class="subtitle">Clean, practical mobile apps built for productivity, news reading, and personal finance.</p>
+    </div>
+  </header>
 
+  <main class="container">
+    <section class="apps-grid">
+      <!-- App 1: World News Reader -->
+      <article class="app-card">
+        <div class="app-header">
+          <div class="app-icon news-icon">WN</div>
+          <div>
+            <h2>World News Reader: Audio &amp; RSS</h2>
+            <span class="tag">News &amp; Magazines</span>
+          </div>
+        </div>
+        <p class="app-desc">
+          Follow global RSS feeds, listen to articles with built-in audio playback, and get 360° multi-source AI summaries in one distraction-free reader.
+        </p>
+        <div class="latest-release" id="latest-worldnewsreader">Loading latest version...</div>
+        <div class="card-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.merpower.worldnewsreader" target="_blank" rel="noopener" class="btn btn-primary">
+            Google Play
+          </a>
+          <button class="btn btn-secondary" onclick="openChangelog('worldnewsreader')">
+            Changelog
+          </button>
+          <a href="#privacy-worldnewsreader" class="btn btn-link">Privacy Policy</a>
+        </div>
+      </article>
+
+      <!-- App 2: FinMate -->
+      <article class="app-card">
+        <div class="app-header">
+          <div class="app-icon fin-icon">FM</div>
+          <div>
+            <h2>FinMate: Expenses &amp; Budget</h2>
+            <span class="tag">Finance</span>
+          </div>
+        </div>
+        <p class="app-desc">
+          Track daily expenses, set monthly budgets, and gain clear insights into your spending habits with a fast, intuitive interface.
+        </p>
+        <div class="latest-release" id="latest-finmate">Loading latest version...</div>
+        <div class="card-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" class="btn btn-primary">
+            Google Play
+          </a>
+          <button class="btn btn-secondary" onclick="openChangelog('finmate')">
+            Changelog
+          </button>
+          <a href="#privacy-finmate" class="btn btn-link">Privacy Policy</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Full Inline Changelogs Section -->
+    <section class="changelog-section">
+      <h2>Release History</h2>
+      <div class="tabs">
+        <button class="tab active" data-app="worldnewsreader" onclick="switchTab('worldnewsreader', this)">World News Reader</button>
+        <button class="tab" data-app="finmate" onclick="switchTab('finmate', this)">FinMate</button>
+      </div>
+      <div id="changelog-timeline" class="timeline"></div>
+    </section>
+  </main>
+
+  <!-- Modal for quick changelog view -->
+  <div id="changelog-modal" class="modal hidden" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-title">Changelog</h3>
+        <button class="close-btn" onclick="closeModal()">&times;</button>
+      </div>
+      <div id="modal-body" class="timeline"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Merpower Apps. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="https://github.com/merpower" target="_blank" rel="noopener">GitHub</a>
+        <span>&bull;</span>
+        <a href="https://play.google.com/store/apps/developer?id=Merpower+Apps" target="_blank" rel="noopener">Google Play Developer Page</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    let changelogData = null;
+
+    async function loadChangelogs() {
+      try {
+        const res = await fetch('changelogs.json?v=' + Date.now());
+        changelogData = await res.json();
+
+        // Populate latest version badges on cards
+        for (const [key, app] of Object.entries(changelogData.apps)) {
+          const el = document.getElementById(`latest-${key}`);
+          if (el && app.versions.length > 0) {
+            const latest = app.versions[0];
+            el.innerHTML = `Latest: <strong>${latest.version}</strong> <span>(${latest.date})</span>`;
+          }
+        }
+
+        // Render default timeline tab
+        renderTimeline('worldnewsreader', 'changelog-timeline');
+      } catch (err) {
+        console.error('Failed to load changelogs:', err);
+      }
+    }
+
+    function renderTimeline(appKey, containerId) {
+      const container = document.getElementById(containerId);
+      if (!changelogData || !changelogData.apps[appKey]) return;
+
+      const versions = changelogData.apps[appKey].versions;
+      container.innerHTML = versions.map(v => `
+        <div class="release-item">
+          <div class="release-meta">
+            <span class="version-pill">${v.version}</span>
+            <span class="release-date">${v.date}</span>
+          </div>
+          <ul>
+            ${v.changes.map(c => `<li>${c}</li>`).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function switchTab(appKey, btn) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      renderTimeline(appKey, 'changelog-timeline');
+    }
+
+    function openChangelog(appKey) {
+      if (!changelogData) return;
+      document.getElementById('modal-title').textContent = `${changelogData.apps[appKey].name} — Changelog`;
+      renderTimeline(appKey, 'modal-body');
+      document.getElementById('changelog-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('changelog-modal').classList.add('hidden');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'changelog-modal') closeModal();
+    }
+
+    loadChangelogs();
+  </script>
+</body>
+</html>
