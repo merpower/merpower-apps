@@ -1,1 +1,48 @@
-
+{
+  "apps": {
+    "worldnewsreader": {
+      "name": "World News Reader: Audio & RSS",
+      "versions": [
+        {
+          "version": "v2.4.0",
+          "date": "2026-11-20",
+          "changes": [
+            "Added 360° Multi-Source AI Summary feature for comprehensive news digests",
+            "Improved audio playback stability and background queue handling",
+            "Performance optimizations and bug fixes"
+          ]
+        },
+        {
+          "version": "v2.3.0",
+          "date": "2026-10-15",
+          "changes": [
+            "Enhanced RSS feed parser for faster article loading",
+            "UI refinements in dark mode"
+          ]
+        }
+      ]
+    },
+    "finmate": {
+      "name": "FinMate: Expenses & Budget",
+      "versions": [
+        {
+          "version": "v1.5.0",
+          "date": "2026-11-10",
+          "changes": [
+            "Added monthly budget progress charts and category breakdowns",
+            "Faster expense entry workflow",
+            "General stability improvements"
+          ]
+        },
+        {
+          "version": "v1.4.0",
+          "date": "2026-09-28",
+          "changes": [
+            "Improved recurring transactions management",
+            "Minor UI polish and bug fixes"
+          ]
+        }
+      ]
+    }
+  }
+}
