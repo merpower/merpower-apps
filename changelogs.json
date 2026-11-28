@@ -7,13 +7,12 @@
           "version": "v2.2.0",
           "date": "2026-11-27",
           "changes": [
-            "• Faster & more reliable Cloud AI summaries and 360° multi-source synthesis with zero setup",
-            "• Full Greek language support across all screens, menus, and notifications",
-            "• Smoother reading experience and faster feed loading",
-            "• Enhanced article sharing and stability improvements",
-            
+            "Faster & more reliable Cloud AI summaries and 360° multi-source synthesis with zero setup",
+            "Full Greek language support across all screens, menus, and notifications",
+            "Smoother reading experience and faster feed loading",
+            "Enhanced article sharing and stability improvements"
           ]
-        },
+        }
       ]
     },
     "finmate": {
