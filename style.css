@@ -416,3 +416,173 @@ body {
   .apps-grid { grid-template-columns: 1fr; }
   .app-card { padding: 22px; border-radius: 24px; }
 }
+
+/* Contact & Developer Info Section */
+.contact-section {
+  margin: 32px 0 72px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.info-card {
+  background: var(--md-sys-color-surface-container);
+  border: 1px solid rgba(142, 144, 153, 0.16);
+  border-radius: 28px;
+  padding: 28px;
+}
+
+.info-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--md-sys-color-on-surface);
+}
+
+.info-note {
+  font-size: 0.88rem;
+  color: var(--md-sys-color-on-surface-variant);
+  margin-bottom: 20px;
+}
+
+.dev-details-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.dev-details-list li {
+  display: flex;
+  flex-direction: column;
+  background: var(--md-sys-color-surface-container-low);
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-size: 0.92rem;
+}
+
+.detail-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--md-sys-color-primary);
+  margin-bottom: 2px;
+}
+
+.dev-details-list a {
+  color: var(--md-sys-color-on-surface);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.dev-details-list a:hover {
+  color: var(--md-sys-color-primary);
+  text-decoration: underline;
+}
+
+/* Social Media Icons (Material 3 Tonal Icon Buttons) */
+.social-block {
+  padding-top: 8px;
+  border-top: 1px solid rgba(142, 144, 153, 0.16);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.social-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+/* Material 3 Outlined Form Controls */
+.m3-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.m3-form input[type="text"],
+.m3-form input[type="email"],
+.m3-form select,
+.m3-form textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--md-sys-color-on-surface);
+  background: var(--md-sys-color-surface-container-low);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 14px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.m3-form input:focus,
+.m3-form select:focus,
+.m3-form textarea:focus {
+  border-color: var(--md-sys-color-primary);
+  box-shadow: 0 0 0 2px rgba(168, 199, 250, 0.2);
+}
+
+.full-width {
+  width: 100%;
+  height: 44px;
+  margin-top: 4px;
+}
+
+.form-status {
+  font-size: 0.88rem;
+  text-align: center;
+  min-height: 20px;
+}
+
+.form-status.success {
+  color: #6ee7b7;
+}
+
+.form-status.error {
+  color: #fca5a5;
+}
+
+@media (max-width: 820px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
