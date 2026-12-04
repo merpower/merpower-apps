@@ -12,6 +12,16 @@
             "Smoother reading experience and faster feed loading",
             "Enhanced article sharing and stability improvements"
           ]
+        },
+        {
+          "version": "v2.3.0",
+          "date": "2026-12-02",
+          "changes": [
+            "• 1-Tap AI Summaries: Tap the new AI button on any news card for instant summaries or audio playback right from your feed.",
+            "• Redesigned Smart Briefing: New top Hero Panel with 1-tap Listen (Top 15) and quick 360° Coverage access.",
+            "• Full Brazilian Portuguese (pt-BR) support.",
+            "• Refreshed onboarding, smoother Dark Mode transitions, and readability & accessibility improvements."
+          ]
         }
       ]
     },
