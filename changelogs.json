@@ -4,16 +4,6 @@
       "name": "World News Reader: Audio & RSS",
       "versions": [
         {
-          "version": "v2.2.0",
-          "date": "2026-11-27",
-          "changes": [
-            "Faster & more reliable Cloud AI summaries and 360° multi-source synthesis with zero setup",
-            "Full Greek language support across all screens, menus, and notifications",
-            "Smoother reading experience and faster feed loading",
-            "Enhanced article sharing and stability improvements"
-          ]
-        },
-        {
           "version": "v2.3.0",
           "date": "2026-12-02",
           "changes": [
@@ -21,6 +11,16 @@
             "• Redesigned Smart Briefing: New top Hero Panel with 1-tap Listen (Top 15) and quick 360° Coverage access.",
             "• Full Brazilian Portuguese (pt-BR) support.",
             "• Refreshed onboarding, smoother Dark Mode transitions, and readability & accessibility improvements."
+          ]
+        },
+        {
+          "version": "v2.2.0",
+          "date": "2026-11-27",
+          "changes": [
+            "Faster & more reliable Cloud AI summaries and 360° multi-source synthesis with zero setup",
+            "Full Greek language support across all screens, menus, and notifications",
+            "Smoother reading experience and faster feed loading",
+            "Enhanced article sharing and stability improvements"
           ]
         }
       ]
