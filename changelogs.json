@@ -29,6 +29,16 @@
       "name": "FinMate: Expense & Budget",
       "versions": [
         {
+          "version": "v1.0.2",
+          "date": "2026-12-01",
+          "changes": [
+           "✨ What's New in v1.0.2:",
+          "• 1-Tap Quick-Add Presets: Log frequent expenses and incomes in 2 seconds with smart chips that auto-fill amount, note, and category.",
+          "• Daily Check-in (21:00): Optional evening reminder in Settings so you never miss logging today's spending.",
+          "• Duplicate Protection & Sharing: Prevents duplicate recurring bills or double-tap saves, plus a new Share FinMate option."
+          ]
+        },
+        {
           "version": "v1.0.1",
           "date": "2026-11-26",
           "changes": [
