@@ -79,6 +79,25 @@
       "name": "My Notes - Notepad & Checklist",
       "versions": [
         {
+          "version": "v3.4.0",
+          "date": "2026-12-04",
+          "changes": [
+          "• New Seasonal Templates: Holiday Gifts & Shopping and 2027 Goals, plus a welcome guide and starter checklist for new users.",
+          "• Refined UI/UX & Accessibility: Cleaner scroll header without card overlap, larger card touch targets, better Dark Mode contrast, and screen reader labels.",
+          "• Completed translations, unified My Notes branding, and stability fixes."
+          ]
+        },
+        {
+          "version": "v3.3.0",
+          "date": "2026-11-29",
+          "changes": [
+           "• Distraction-free reading & writing: Removed ads from inside open notes and checklists, plus a 3-day ad-free welcome for new users.",
+           "• Upgraded My Notes Pro: Automatic Cloud Sync & Backup, unlimited PDF Export, Biometric App Lock, and unlimited voice notes.",
+          "• Refined card layout across Home, Categories, Favorites, and Archives.",
+          "• Expanded Android 7.0+ support with performance and stability improvements."
+          ]
+        },
+        {
           "version": "v3.2.0",
           "date": "2026-11-21",
           "changes": [
