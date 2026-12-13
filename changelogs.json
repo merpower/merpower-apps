@@ -4,6 +4,16 @@
       "name": "World News Reader: Audio & RSS",
       "versions": [
         {
+          "version": "v2.4.0",
+          "date": "2026-12-12",
+          "changes": [
+            "• Festive Winter UI: subtle snowfall & holiday ornaments in headers and menu (toggleable in Settings) + Holidays news filter.",
+            "• International Days: 54 UN & global observances offline in 7 languages, accessible from the feed and menu.",
+            "• Cleaner AI & 360° summaries with rich formatting, plus 4 new Quote Card themes (including Christmas Red & Winter Snow).",
+            "• Stability & deep-link routing improvements."
+          ]
+        },
+        {
           "version": "v2.3.0",
           "date": "2026-12-02",
           "changes": [
@@ -28,6 +38,16 @@
     "finmate": {
       "name": "FinMate: Expense & Budget",
       "versions": [
+        {
+          "version": "v1.1.0",
+          "date": "2026-12-13",
+          "changes": [
+         "• Year in Review (FinMate Wrapped): Explore your annual income, expenses, savings rate, top categories, best months, and share your summary.",
+        "• Tag Analytics: Track spending and income grouped by #tag in Analytics and tap any tag to view its transactions.",
+        "• Festive Winter UI: Subtle snowfall and seasonal holiday accents (toggleable in Settings).",
+        "• Stability and analytics improvements."
+          ]
+        },
         {
           "version": "v1.0.2",
           "date": "2026-12-01",
@@ -54,6 +74,16 @@
       "name": "Ειδήσεις Τώρα - Ελληνικά Νέα",
       "versions": [
         {
+          "version": "v2.6.1",
+          "date": "2026-12-12",
+          "changes": [
+            "• Offline Εορτολόγιο: Σταθερές & κινητές εορτές, αργίες, Παγκόσμιες Ημέρες και άτονη αναζήτηση ονόματος.",
+            "• Προσωπικές Ευχές & Banner: Ημερήσιο banner στην αρχική ροή και αποστολή ευχών ανά όνομα με 3 έτοιμα templates.",
+            "• 🎄 Εορταστικό UI: Νιφάδες & στατικά χριστουγεννιάτικα στολίδια σε όλη την εφαρμογή (με διακόπτη στις Ρυθμίσεις).",
+            "• Βελτιώσεις: Ασφαλέστερη πλοήγηση από widgets/links, δυναμικό «Σαν σήμερα» & καθαρότερη αντίθεση σε Light Mode."
+          ]
+        },
+        {
           "version": "v2.6.0",
           "date": "2026-12-03",
           "changes": [
@@ -78,6 +108,15 @@
      "mynotes": {
       "name": "My Notes - Notepad & Checklist",
       "versions": [
+        {
+          "version": "v3.5.0",
+          "date": "2026-12-13",
+          "changes": [
+          "• Festive / Winter UI: Subtle snowfall, seasonal accents, festive home greeting, and a toggle in Settings.",
+          "• Smoother Animations: Refined title transitions when opening and closing notes and checklists.",
+          "• Notifications & Updates: Added push notifications and in-app announcements, plus stability improvements."
+          ]
+        },
         {
           "version": "v3.4.0",
           "date": "2026-12-04",
