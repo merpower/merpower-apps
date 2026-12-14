@@ -1,1 +1,141 @@
-
+<!DOCTYPE html>
+<!-- FinMate landing page — MerPower Apps -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FinMate: Expense &amp; Budget Tracker for Android | MerPower Apps</title>
+<meta name="description" content="Know what is safe to spend today. FinMate reserves upcoming bills and subscriptions, tracks expenses and budgets offline, and keeps your financial data on your device." />
+<meta name="author" content="Anastasios Meresentzis" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#0a1633" />
+<link rel="canonical" href="https://merpower.github.io/merpower-apps/finmate/" />
+<link rel="icon" href="../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon-512.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="MerPower Apps" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="FinMate: Expense &amp; Budget" />
+<meta property="og:description" content="Your bank balance does not tell you what is safe to spend today. FinMate does." />
+<meta property="og:url" content="https://merpower.github.io/merpower-apps/finmate/" />
+<meta property="og:image" content="https://merpower.github.io/merpower-apps/assets/og-finmate.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="FinMate Safe-to-Spend screen by MerPower Apps" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="FinMate: Expense &amp; Budget" />
+<meta name="twitter:description" content="Know what is safe to spend today, after upcoming bills and subscriptions are reserved." />
+<meta name="twitter:image" content="https://merpower.github.io/merpower-apps/assets/og-finmate.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "FinMate: Expense & Budget",
+      "operatingSystem": "Android",
+      "applicationCategory": "FinanceApplication",
+      "url": "https://play.google.com/store/apps/details?id=com.merpower.financialmanager",
+      "softwareVersion": "1.1.0",
+      "dateModified": "2026-12-13",
+      "author": { "@id": "https://merpower.github.io/merpower-apps/#person" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "MerPower Apps", "item": "https://merpower.github.io/merpower-apps/" },
+        { "@type": "ListItem", "position": 2, "name": "FinMate", "item": "https://merpower.github.io/merpower-apps/finmate/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a1633;--card:#12224d;--text:#eef2ff;--muted:#b9c4e6;--accent:#22c7e8}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;gap:12px;padding:18px 0}
+  header img{width:40px;height:40px;border-radius:10px} header a{color:var(--text);text-decoration:none;font-weight:700}
+  nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap} nav a{color:var(--muted);font-weight:500}
+  .hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:36px 0 48px}
+  h1{font-size:2.4rem;line-height:1.15;margin:.2em 0} .lede{color:var(--muted);font-size:1.15rem}
+  .cta{display:inline-block;background:var(--accent);color:#04222e;font-weight:800;padding:14px 26px;border-radius:14px;text-decoration:none;margin-top:14px}
+  .ver{color:var(--muted);margin-top:12px;font-size:.95rem}
+  .hero img{width:100%;max-width:1020px;height:auto;border-radius:24px;display:block;margin:0 auto}
+  section{padding:28px 0} h2{font-size:1.6rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border-radius:18px;padding:20px} .card p{color:var(--muted);margin:.4em 0 0}
+  ol.steps li{margin:10px 0;color:var(--muted)} ol.steps strong{color:var(--text)}
+  details{background:var(--card);border-radius:14px;padding:14px 18px;margin:10px 0}
+  details p{color:var(--muted)}
+  footer{border-top:1px solid #22366b;padding:26px 0 40px;color:var(--muted)}
+  footer a{color:var(--muted)}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../assets/merpower-logo.png" alt="MerPower Apps logo" width="40" height="40" />
+    <a href="../">MerPower Apps</a>
+    <nav aria-label="MerPower Apps">
+      <a href="../world-news-reader/">World News Reader</a>
+      <a href="../">My Notes</a>
+      <a href="../" lang="el">Ειδήσεις Τώρα</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>FinMate: Expense &amp; Budget</h1>
+        <p class="lede">Your bank balance does not tell you what is safe to spend today. FinMate reserves upcoming bills, subscriptions and your safety buffer, then shows your daily Safe-to-Spend amount until your target date or payday.</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" aria-label="Get FinMate on Google Play">Get it on Google Play</a>
+        <p class="ver">Latest version 1.1.0 · 2026-12-13 · Free to download, with ads</p>
+      </div>
+      <img src="../assets/finmate-safe-to-spend.jpg" alt="FinMate Cash Overview screen showing the Safe-to-Spend amount" width="1600" height="900" loading="eager" />
+    </div>
+    <section>
+      <h2>A balance is not a budget</h2>
+      <p>Money in your account can look comfortable right up until rent, subscriptions and bills arrive. FinMate looks ahead first, sets that money aside, and turns what is really available into one clear daily number.</p>
+    </section>
+    <section>
+      <h2>What it does</h2>
+      <div class="grid">
+        <div class="card"><strong>🛡️ Safe-to-Spend</strong><p>Upcoming bills, subscriptions and your safety buffer are reserved before FinMate calculates what you can spend each day.</p></div>
+        <div class="card"><strong>🧾 Expenses &amp; budgets</strong><p>Track income and spending, set category budgets and keep recurring obligations in view.</p></div>
+        <div class="card"><strong>🏷️ Tag Analytics</strong><p>Group spending and income by #tag, then tap any tag to see its transactions.</p></div>
+        <div class="card"><strong>🎁 Year in Review</strong><p>Annual income, expenses, savings rate, top categories and best months in a shareable FinMate Wrapped summary.</p></div>
+        <div class="card"><strong>🔔 Bill reminders</strong><p>Local notifications remind you about upcoming due dates, recurring expenses and payday.</p></div>
+        <div class="card"><strong>🔒 Private by design</strong><p>No account and no bank login. Your financial records stay in a local database on your device, with optional PIN or biometric app lock.</p></div>
+      </div>
+    </section>
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Add your money and commitments.</strong> Income, expenses, budgets, bills and subscriptions.</li>
+        <li><strong>FinMate reserves what is coming.</strong> Upcoming obligations and your safety buffer are set aside first.</li>
+        <li><strong>Check Safe-to-Spend.</strong> One daily amount until your target date or payday.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Questions</h2>
+      <details><summary>Is FinMate free?</summary><p>Yes — free to download on Google Play, supported by ads. An optional permanent Ad-Free Pro upgrade is available in the app.</p></details>
+      <details><summary>Does FinMate connect to my bank?</summary><p>No. FinMate does not ask for bank credentials or card numbers and does not connect to banking services. You enter your records yourself.</p></details>
+      <details><summary>Where is my financial data stored?</summary><p>On your device, in a local database. No account is required, and no financial amounts or transaction notes are sent to analytics. Anonymous crash reports only help us fix problems.</p></details>
+      <details><summary>Can I export my data?</summary><p>Yes. You can export your transaction history to CSV or JSON backup files whenever you choose.</p></details>
+    </section>
+    <section>
+      <h2>Know what today can afford</h2>
+      <p>Download FinMate free on Google Play and check your Safe-to-Spend amount before you spend.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.merpower.financialmanager" target="_blank" rel="noopener" aria-label="Get FinMate on Google Play">Get it on Google Play</a>
+    </section>
+  </main>
+  <footer>
+    <p>FinMate by Anastasios Meresentzis · <a href="../">MerPower Apps</a> ·
+    <a href="https://merpower.github.io/privacy-policy/finmate.html" target="_blank" rel="noopener">Privacy Policy</a></p>
+  </footer>
+</div>
+</body>
+</html>
