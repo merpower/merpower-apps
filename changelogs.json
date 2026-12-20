@@ -1,7 +1,7 @@
 {
   "apps": {
     "worldnewsreader": {
-      "name": "World News Reader: Audio & RSS",
+      "name": "World News Briefing: Listen",
       "versions": [
         {
           "version": "v2.4.0",
@@ -36,7 +36,7 @@
       ]
     },
     "finmate": {
-      "name": "FinMate: Expense & Budget",
+      "name": "FinMate: Safe-to-Spend Budget",
       "versions": [
         {
           "version": "v1.1.0",
